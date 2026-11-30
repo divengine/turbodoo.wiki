@@ -1,0 +1,32 @@
+**[[Turbodoo|Home]]**
+
+* [[Installation]]
+* [[Getting Started]]
+
+**Manual**
+
+* [[The Desktop]]
+* [[Editing]]
+* [[Python Intelligence]]
+* [[Debugging]]
+* [[Git]]
+* [[New Odoo Module]]
+* [[Add Models and Fields]]
+* [[Addon Inventory]]
+* [[Odoo Models]]
+* [[Frontend Files]]
+* [[Workspaces]]
+* [[Connections and Instances]]
+
+**Reference**
+
+* [[Command Line]]
+* [[Keyboard Reference]]
+* [[Testing and Quality]]
+* [[Troubleshooting]]
+
+**Links**
+
+* [Repository](https://github.com/divengine/turbodoo)
+* [Releases](https://github.com/divengine/turbodoo/releases)
+* [Issues](https://github.com/divengine/turbodoo/issues)
