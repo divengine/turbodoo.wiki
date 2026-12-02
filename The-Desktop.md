@@ -34,4 +34,4 @@ Options > Colors previews and chooses among Turbo Pascal, Turbo C, Free Pascal, 
 
 ## Safety
 
-Turbodoo asks before closing or exiting with unsaved changes, and before overwriting a file another program changed. It refuses to open non-UTF-8 or binary files rather than risk rewriting them. Saving replaces the file atomically. Saving a source file never touches an Odoo database.
+Turbodoo asks before closing or exiting with unsaved changes (Yes saves, No discards, Cancel or C keeps the window), and before overwriting a file another program changed. Save as asks before replacing a file, and refuses a file open in another window. It refuses to open non-UTF-8 or binary files rather than risk rewriting them. Saving replaces the file atomically. Saving a source file never touches an Odoo database.
