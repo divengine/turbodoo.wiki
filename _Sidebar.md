@@ -17,6 +17,7 @@
 * [[Frontend Files]]
 * [[Workspaces]]
 * [[Connections and Instances]]
+* [[Web Mode]]
 
 **Reference**
 

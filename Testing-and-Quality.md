@@ -5,6 +5,7 @@ Every change to Turbodoo runs, in CI:
 - the unit and integration tests on Linux, macOS and Windows, with Python 3.11 and 3.12;
 - the **acceptance journeys**: what a developer does, from the keys to what is on the screen and on disk, with Textual's Pilot (open, edit and save; a new module; Add fields with its diff; the models window; the addon inventory; F12 in XML; completion with Ctrl+Space; debugging a script; creating a workspace);
 - the **real terminal** scenarios: the installed `turbodoo` started in a pseudo-terminal with Microsoft's tui-test, keys as a terminal sends them, the exit code, and no process left behind (not the program being debugged, debugpy, nor the language server);
+- the **web mode** scenarios, on Linux and Windows: `turbodoo --web` started by the installed launcher (`turbodoo.exe` on Windows) and by the one-file binary, opened in Chromium with Playwright (menus, keys and mouse, Unicode, the clipboard, CRLF kept on save, tabs, completion, and no process left after Ctrl+C);
 - a build of the wheel installed in a clean environment;
 - the documentation's links.
 
@@ -17,4 +18,5 @@ The scenarios, their preconditions and what they expect are in the repository's 
 ```sh
 pip install -e ".[dev,python]" -r acceptance/requirements.txt
 python -m pytest -v acceptance/journeys acceptance/terminal
+python -m playwright install chromium && python -m pytest -v acceptance/web
 ```
