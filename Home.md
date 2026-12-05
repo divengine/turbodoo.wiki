@@ -17,6 +17,7 @@ It is built in the spirit of the Borland IDEs: a desktop of overlapping windows,
 - **Understand the code base.** The addon inventory reads every manifest without running it; Window > Odoo models shows each model's fields, extensions and relations across the addons: see [[Addon Inventory]] and [[Odoo Models]].
 - **Frontend files.** F12 from an `inherit_id`, `ref`, `t-call` or a component's template to its declaration, and from a manifest's assets to the files: see [[Frontend Files]].
 - **Git.** Changes, diffs, commits and history: see [[Git]].
+- **In a web browser.** `turbodoo --web` serves the same desktop to a browser on this machine, each tab its own Turbodoo: see [[Web Mode]].
 - **Workspaces and instances.** Non-secret settings in `.turbodoo/settings.json`, named Odoo instances with their routes (the JSON-2 API, an `odoo-bin shell`, docker, ssh), secrets kept out of files, and read-only inspection of a running Odoo: see [[Workspaces]] and [[Connections and Instances]].
 
 Turbodoo is free software under the GPL, version 3 or later. It is at an early stage: what is here is tested, in CI, on every change (see [[Testing and Quality]]); what is planned is said to be planned.
