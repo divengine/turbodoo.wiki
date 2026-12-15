@@ -16,4 +16,18 @@ turbodoo models ~/src/odoo/addons                      # every model, by module
 turbodoo models ~/src/odoo sale.order --depth 2 --incoming --json
 ```
 
-Tests, migrations and files that never mention `_name` or `_inherit` are not parsed; Odoo Community 19's 640 addons are read in about 5 seconds. The live adapter, from a running instance's metadata, is the next step (see [[Connections and Instances]]).
+Tests, migrations and files that never mention `_name` or `_inherit` are not parsed; Odoo Community 19's 640 addons are read in about 5 seconds.
+
+## From a running instance
+
+**Ctrl+E** in the window (or **Window > Odoo models source**) chooses where the models come from: the open folder, as above; an instance of the [[workspace|Workspaces]] with a **JSON-2** route; or both, compared.
+
+![Odoo models source: the folder, or the instance dev compared with it or alone](images/odoo-models-source.png)
+
+![The folder compared with an instance](images/odoo-models-live.png)
+
+- **Compared**, a model or field that only the source has is marked: its module is not installed, or not upgraded. What only the instance has is listed apart. What the instance refused to say is marked **denied**, never missing.
+- **Alone**, the instance's models are listed by the module that owns them.
+- A model's fields are read when you unfold it, one model at a time. **Ctrl+R** reads everything again.
+
+It is read-only: only `ir.model` and field metadata are read, never a record, and nothing is written. The key comes from the route's credential provider; the `session` provider asks for it once per run (see [[Connections and Instances]]).

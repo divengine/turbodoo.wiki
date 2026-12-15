@@ -20,6 +20,7 @@
 | Ctrl+F8, a click on a line number | Run > Toggle breakpoint |
 | Ctrl+F3 | Run > Call stack |
 | Ctrl+B, Alt+L | Window > Explorer, Window > Outline |
+| Ctrl+E (in Odoo models) | Window > Odoo models source |
 | Alt+G | the Git menu |
 | Alt+I | the Instances menu |
 | F5, F6, Shift+F6, Alt+1..9 | zoom, next and previous window, the window of that number |

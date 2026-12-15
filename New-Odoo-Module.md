@@ -19,4 +19,4 @@ The files are ordinary Odoo source: `__manifest__.py`, `__init__.py`, `models/__
 
 ![The preview](images/new-module-preview.png)
 
-To extend the module afterwards, see [[Add Models and Fields]].
+To extend the module afterwards, see [[Add Models and Fields]] and [[Controllers and OWL Components]].

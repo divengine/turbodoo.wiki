@@ -8,7 +8,7 @@ The Explorer at the left, the editors in the middle, the Outline at the right; m
 
 - **Enter** (or a double click) opens a file, or opens and closes a folder. **Right**, Space or a click on `►` unfolds a folder, or a Python file into its symbols: `M` a model with its `_name` or `_inherit`, `F` a field (`author_id: Many2one → res.partner`), `m` a method with its `@api` decorators, `C` a class, `f` a function. Enter on a symbol opens the file at that line.
 - Typing filters the tree.
-- **Ins** new file, **F7** new folder, **F2** rename, **Del** delete (with confirmation), **Ctrl+X / Ctrl+C / Ctrl+V** cut, copy and paste, **Ctrl+R** refresh, **Alt+F10** or a right click the local menu (also *Move to...*, *Add model to module*, *Add fields to model*); drag a file onto a folder to move it. Open editors follow a renamed or moved file. Nothing is created, moved or deleted outside the open folder.
+- **Ins** new file, **F7** new folder, **F2** rename, **Del** delete (with confirmation), **Ctrl+X / Ctrl+C / Ctrl+V** cut, copy and paste, **Ctrl+R** refresh, **Alt+F10** or a right click the local menu (also *Move to...*, *Add model to module*, *Add fields to model*, *Add controller*, *Add OWL component*); drag a file onto a folder to move it. Open editors follow a renamed or moved file. Nothing is created, moved or deleted outside the open folder.
 - An Odoo addon's folder is marked `♦` with its manifest's version; with the bar on it, the status line sums the addon up: its name, dependencies, files by group and its first problem (see [[Addon Inventory]]).
 - In a Git repository, changed files and the folders that hold them are marked, and the bottom border shows the branch (see [[Git]]).
 

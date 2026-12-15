@@ -12,6 +12,7 @@
 * [[Git]]
 * [[New Odoo Module]]
 * [[Add Models and Fields]]
+* [[Controllers and OWL Components]]
 * [[Addon Inventory]]
 * [[Odoo Models]]
 * [[Frontend Files]]
