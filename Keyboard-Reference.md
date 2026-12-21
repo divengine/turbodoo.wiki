@@ -19,6 +19,8 @@
 | Ctrl+F2 | Run > Program reset |
 | Ctrl+F8, a click on a line number | Run > Toggle breakpoint |
 | Ctrl+F3 | Run > Call stack |
+| Ctrl+] (in an Odoo shell) | the keyboard back to the desktop; a click in the shell gives it to the shell again |
+| Shift+PgUp, Shift+PgDn (in an Odoo shell) | scroll the shell's history |
 | Ctrl+B, Alt+L | Window > Explorer, Window > Outline |
 | Ctrl+E (in Odoo models) | Window > Odoo models source |
 | Alt+G | the Git menu |
@@ -26,6 +28,8 @@
 | F5, F6, Shift+F6, Alt+1..9 | zoom, next and previous window, the window of that number |
 | Alt+F3, Ctrl+W | close the active window |
 | F1 | Help > About |
-| Alt+X | exit |
+| Alt+X | exit (asks first about running Odoo shells) |
+
+In an [[Odoo Shell]] window every key is the shell's, these shortcuts included, until Ctrl+].
 
 In the Explorer: Ins new file, F7 new folder, F2 rename, Del delete, Ctrl+X / Ctrl+C / Ctrl+V, Ctrl+R refresh, Alt+F10 the local menu. In dialogs: Esc cancels, Enter presses the default button, Tab goes to the next control, Alt+letter to the control with that letter; in a group of options, the arrows move and Space chooses.

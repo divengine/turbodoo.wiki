@@ -36,6 +36,8 @@ Most keys reach Turbodoo, F5 (Zoom) among them. A few the browser never gives to
 | Ctrl+W (close the tab) | Alt+F3 to close a window |
 | Ctrl+N (new window) | Ctrl+Space or Edit > Complete |
 
+An [[Odoo Shell]] opened in web mode runs on the machine that serves Turbodoo, as the language server and the debugger do.
+
 ## Clipboard
 
 Ctrl+C, Ctrl+X and Ctrl+V in Turbodoo use your system's clipboard. The browser may ask once for permission to read it.
