@@ -24,8 +24,8 @@ Turbodoo needs Python 3.11 or later. It is not on PyPI yet: install it from the 
 wheel of a release. The `[python]` extra brings basedpyright and debugpy:
 
 ```sh
-uv tool install 'turbodoo[python] @ git+https://github.com/divengine/turbodoo@v0.2.0'
-pipx install 'turbodoo[python] @ https://github.com/divengine/turbodoo/releases/download/v0.2.0/turbodoo-0.2.0-py3-none-any.whl'
+uv tool install 'turbodoo[python] @ git+https://github.com/divengine/turbodoo@v0.2.1'
+pipx install 'turbodoo[python] @ https://github.com/divengine/turbodoo/releases/download/v0.2.1/turbodoo-0.2.1-py3-none-any.whl'
 ```
 
 From a clone of the repository:
