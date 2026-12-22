@@ -25,7 +25,7 @@ wheel of a release. The `[python]` extra brings basedpyright and debugpy:
 
 ```sh
 uv tool install 'turbodoo[python] @ git+https://github.com/divengine/turbodoo@v0.3.1'
-pipx install 'turbodoo[python] @ https://github.com/divengine/turbodoo/releases/download/v0.3.1/turbodoo-0.3.0-py3-none-any.whl'
+pipx install 'turbodoo[python] @ https://github.com/divengine/turbodoo/releases/download/v0.3.1/turbodoo-0.3.1-py3-none-any.whl'
 ```
 
 From a clone of the repository:
