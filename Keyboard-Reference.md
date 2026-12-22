@@ -21,6 +21,7 @@
 | Ctrl+F3 | Run > Call stack |
 | Ctrl+] (in an Odoo shell) | the keyboard back to the desktop; a click in the shell gives it to the shell again |
 | Shift+PgUp, Shift+PgDn (in an Odoo shell) | scroll the shell's history |
+| Ctrl+] then Ctrl+Space (in an Odoo shell) | Edit > Insert model or field: a model's or field's name, written at the shell's prompt |
 | Ctrl+B, Alt+L | Window > Explorer, Window > Outline |
 | Ctrl+E (in Odoo models) | Window > Odoo models source |
 | Alt+G | the Git menu |

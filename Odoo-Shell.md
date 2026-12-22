@@ -63,6 +63,27 @@ The program (`odoo-bin`, `odoo`), the interpreter and the configuration file are
 - When the shell ends, the window stays, saying how it ended, until you close it.
 - Closing a window whose shell is still running asks first; so do **Window > Close all** and **Alt+X**, once for all the shells.
 
+## Models and fields at hand
+
+From 0.3.1. Not sure whether the field was `partner_id` or `partner_invoice_id`, or which values a selection takes? Press **Ctrl+]** and then **Ctrl+Space** in the shell's window (or **Edit > Insert model or field...**): a picker of models and fields opens, and what you choose is written at the shell's prompt.
+
+![The picker over an Odoo shell: library.book's tag_ids walked into library.tag, its fields filtered by "name"](images/odoo-shell-assist.png)
+
+- **Type to filter.** Enter on a model lists its fields: type, label, related model, the values of a selection and, from the source, the addon, file and line that declare the field. Odoo's own fields (`id`, `display_name`, `create_uid`...) and those a model takes from its parents (`mail.thread`) are there too.
+- **Enter on a relation goes into the related model**, so a path is built a step at a time: `partner_id.country_id.code`. **Enter on a selection** lists its values. **Backspace**, with nothing typed in the filter, goes back one step.
+- **What is written**, one button each:
+
+| Button | Writes, for `sale.order` and `partner_id.country_id` |
+|---|---|
+| **Path** (Enter on a field) | `partner_id.country_id` |
+| **Name** | `country_id` |
+| **Env model** | `env['sale.order']` |
+| **Model name** | `'sale.order'` |
+| **Value** (Enter on a value) | the selection's value, quoted: `'draft'` |
+
+- The text lands where the cursor is, **without Enter**: nothing runs until you press it. The keyboard is then the shell's again.
+- **Where the models and fields come from:** a shell opened from **Instances > Odoo shell** reads its instance through the instance's JSON-2 route, when it has one: the database's installed modules and fields, as the route's user may see them. The open folder's addons, as their source declares them, are the other source (the **Source** button), and the only one for Run > Odoo shell. Fields are read one model at a time, when you open it, and kept while the window is open. Nothing is typed into your shell to find them.
+
 ## In web mode
 
 The shell works the same in [[Web Mode]]: the program runs on the machine that serves Turbodoo, as the language server and the debugger do. The keys the browser keeps for itself (Ctrl+W, Ctrl+N) never reach the shell.
