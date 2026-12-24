@@ -14,7 +14,7 @@
 | Alt+Left | Search > Go back |
 | Ctrl+Space, Ctrl+N | Edit > Complete |
 | Ctrl+Z, Ctrl+Y, Ctrl+X, Ctrl+C, Ctrl+V, Ctrl+A | undo, redo, cut, copy, paste, select all |
-| Ctrl+F9 | Run > Run (to the next breakpoint) |
+| Ctrl+F9 | Run > Run (to the next breakpoint); in a `.oql` window or the OQL console, the statement at the cursor |
 | F7, F8, Shift+F8 | Run > Trace into, Step over, Step out |
 | Ctrl+F2 | Run > Program reset |
 | Ctrl+F8, a click on a line number | Run > Toggle breakpoint |
@@ -32,5 +32,7 @@
 | Alt+X | exit (asks first about running Odoo shells) |
 
 In an [[Odoo Shell]] window every key is the shell's, these shortcuts included, until Ctrl+].
+
+In the OQL console: Up and Down on an empty editor bring back the statements run, Tab and Shift+Tab go between the editor and the results, Alt+F10 opens the results' menu, and typing over the results filters them: see [[OQL]].
 
 In the Explorer: Ins new file, F7 new folder, F2 rename, Del delete, Ctrl+X / Ctrl+C / Ctrl+V, Ctrl+R refresh, Alt+F10 the local menu. In dialogs: Esc cancels, Enter presses the default button, Tab goes to the next control, Alt+letter to the control with that letter; in a group of options, the arrows move and Space chooses.

@@ -10,6 +10,7 @@
 * [[Python Intelligence]]
 * [[Debugging]]
 * [[Odoo Shell]]
+* [[OQL]]
 * [[Git]]
 * [[New Odoo Module]]
 * [[Add Models and Fields]]

@@ -28,6 +28,8 @@ turbodoo instance modules staging --route shell
 
 Through the shell, docker and ssh routes (`BatchMode`, never a password prompt), `instance info` reports each route's version, database and user and whether they agree, and `instance modules` lists the modules. These routes run programs that the settings name, so they run only in a workspace you trusted, or for your own global instances.
 
+On a JSON-2 route, **Changes** (`"writes": true`) lets [[OQL]] change records through it, each change previewed and confirmed; without it the route only reads. It is accepted for your own global instances and in a workspace you trusted. **Instances > OQL console** and **OQL journal** are described in [[OQL]].
+
 **Instances > Odoo shell** opens an interactive Odoo shell through a shell route you marked **Interactive Odoo shell** in Manage connections (`"interactive": true`): see [[Odoo Shell]].
 
 Tried on a local Odoo 19.0 (JSON-2 and the local shell); Odoo 20 is implemented from its source; docker and ssh are tested with stand-ins. The JSON-2 API needs an Odoo plan that includes it.
